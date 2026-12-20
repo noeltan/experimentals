@@ -1,4 +1,6 @@
-# Vinyl Shelf for iPhone: UX redesign spec (SwiftUI, iOS 18+)
+# Vinyl Shelf for iPhone: UX redesign spec
+
+> This review was written as a SwiftUI spec, and `index.html` now implements it as a web page that behaves like an iPhone app. SwiftUI names below map to web equivalents: system fonts (`ui-serif` gives New York, `ui-rounded` gives SF Pro Rounded), View Transitions for the zoom, and a long-press menu for the context menu. Left out on the web: haptics (iOS Safari has no vibration API), widgets, App Intents and Live Activities. Persistence is `localStorage` in place of SwiftData.
 
 Design direction in one line: **the covers are the interface.** A dense, Apple Music-grade cover grid as home, a zoom transition into an immersive detail page tinted by the sleeve, and a collector layer (Now Spinning, plays, favourites, editable notes) that turns a catalogue into something you open every time you put a record on.
 
