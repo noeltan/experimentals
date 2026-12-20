@@ -1,0 +1,12 @@
+{
+  "name": "vinyl-shelf",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "start": "node server.mjs"
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "^1.3.0",
+    "google-auth-library": "^11.3.1"
+  }
+}
