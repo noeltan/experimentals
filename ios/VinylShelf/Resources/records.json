@@ -1,0 +1,1100 @@
+[
+ {
+  "id": 1,
+  "artist": "A Tribe Called Quest",
+  "title": "The Low End Theory",
+  "category": "Hip-hop, electronic & other",
+  "notes": "",
+  "needsCheck": false,
+  "art": "art-001.jpg"
+ },
+ {
+  "id": 2,
+  "artist": "Bill Evans",
+  "title": "The Complete Village Vanguard Recordings, 1961",
+  "category": "Jazz",
+  "notes": "Box set",
+  "needsCheck": false,
+  "art": "art-002.jpg"
+ },
+ {
+  "id": 3,
+  "artist": "Carla Bruni",
+  "title": "Quelqu'un m'a dit",
+  "category": "Pop, R&B & indie",
+  "notes": "",
+  "needsCheck": false,
+  "art": "art-003.jpg"
+ },
+ {
+  "id": 4,
+  "artist": "Carpenters",
+  "title": "Christmas Once More",
+  "category": "Christmas",
+  "notes": "A&M, 2024",
+  "needsCheck": false,
+  "art": "art-004.jpg"
+ },
+ {
+  "id": 5,
+  "artist": "Casiopea",
+  "title": "Casiopea",
+  "category": "Japanese pop, city pop & fusion",
+  "notes": "Alfa, 1979. Clear orange reissue with obi",
+  "needsCheck": false,
+  "art": "art-005.jpg"
+ },
+ {
+  "id": 6,
+  "artist": "Casiopea",
+  "title": "Golden Waves / Forbidden Fruits",
+  "category": "Japanese pop, city pop & fusion",
+  "notes": "Pony Canyon PCJA-00023, 12-inch single, 45 RPM, Japan 1997",
+  "needsCheck": false,
+  "art": null
+ },
+ {
+  "id": 7,
+  "artist": "Casiopea",
+  "title": "Jive Jive",
+  "category": "Japanese pop, city pop & fusion",
+  "notes": "With obi",
+  "needsCheck": false,
+  "art": "art-007.jpg"
+ },
+ {
+  "id": 8,
+  "artist": "Casiopea",
+  "title": "Mint Jams",
+  "category": "Japanese pop, city pop & fusion",
+  "notes": "1982, with obi",
+  "needsCheck": false,
+  "art": "art-008.jpg"
+ },
+ {
+  "id": 9,
+  "artist": "Chaeyoung (TWICE)",
+  "title": "Lil Fantasy vol.1",
+  "category": "Pop, R&B & indie",
+  "notes": "JYP, 2025",
+  "needsCheck": false,
+  "art": "art-009.jpg"
+ },
+ {
+  "id": 10,
+  "artist": "Chappell Roan",
+  "title": "The Rise and Fall of a Midwest Princess",
+  "category": "Pop, R&B & indie",
+  "notes": "",
+  "needsCheck": false,
+  "art": "art-010.jpg"
+ },
+ {
+  "id": 11,
+  "artist": "Charles Mingus",
+  "title": "Town Hall Concert 1964 Vol. 1",
+  "category": "Jazz",
+  "notes": "",
+  "needsCheck": false,
+  "art": "art-011.jpg"
+ },
+ {
+  "id": 12,
+  "artist": "Charlie Lim",
+  "title": "Check-Hook",
+  "category": "Pop, R&B & indie",
+  "notes": "2018 album. Japan edition with obi",
+  "needsCheck": false,
+  "art": "art-012.jpg"
+ },
+ {
+  "id": 13,
+  "artist": "Chet Baker",
+  "title": "At George Jazzcafé, Arnhem 1983",
+  "category": "Jazz",
+  "notes": "Record Store Day, April 2026",
+  "needsCheck": false,
+  "art": null
+ },
+ {
+  "id": 14,
+  "artist": "Chet Baker",
+  "title": "Chet Baker in New York",
+  "category": "Jazz",
+  "notes": "",
+  "needsCheck": false,
+  "art": "art-014.jpg"
+ },
+ {
+  "id": 15,
+  "artist": "Chet Baker",
+  "title": "Chet Baker in Tokyo: Four",
+  "category": "Jazz",
+  "notes": "King / Paddle Wheel, NAS-2090",
+  "needsCheck": false,
+  "art": "art-015.jpg"
+ },
+ {
+  "id": 16,
+  "artist": "Chet Baker",
+  "title": "Chet Baker in Tokyo: Memories",
+  "category": "Jazz",
+  "notes": "King / Paddle Wheel",
+  "needsCheck": false,
+  "art": "art-016.jpg"
+ },
+ {
+  "id": 17,
+  "artist": "Chet Baker",
+  "title": "Chet Baker Sings",
+  "category": "Jazz",
+  "notes": "",
+  "needsCheck": false,
+  "art": "art-017.jpg"
+ },
+ {
+  "id": 18,
+  "artist": "Chet Baker",
+  "title": "Cool Cat",
+  "category": "Jazz",
+  "notes": "",
+  "needsCheck": false,
+  "art": "art-018.jpg"
+ },
+ {
+  "id": 19,
+  "artist": "Chet Baker",
+  "title": "Live in Japan 1986 Sendai Vol. 1",
+  "category": "Jazz",
+  "notes": "",
+  "needsCheck": false,
+  "art": null
+ },
+ {
+  "id": 20,
+  "artist": "Chet Baker",
+  "title": "Live in Japan 1986 Sendai Vol. 2",
+  "category": "Jazz",
+  "notes": "",
+  "needsCheck": false,
+  "art": null
+ },
+ {
+  "id": 21,
+  "artist": "Childish Gambino",
+  "title": "Awaken, My Love!",
+  "category": "Pop, R&B & indie",
+  "notes": "",
+  "needsCheck": false,
+  "art": "art-021.jpg"
+ },
+ {
+  "id": 22,
+  "artist": "Edu Lobo",
+  "title": "Cantiga de Longe",
+  "category": "Pop, R&B & indie",
+  "notes": "",
+  "needsCheck": false,
+  "art": "art-022.jpg"
+ },
+ {
+  "id": 23,
+  "artist": "Ella Fitzgerald",
+  "title": "Ella Wishes You a Swinging Christmas",
+  "category": "Christmas",
+  "notes": "",
+  "needsCheck": false,
+  "art": "art-023.jpg"
+ },
+ {
+  "id": 24,
+  "artist": "Epik High",
+  "title": "PUMP",
+  "category": "Pop, R&B & indie",
+  "notes": "Collector's Edition LP, 2024",
+  "needsCheck": false,
+  "art": "art-024.jpg"
+ },
+ {
+  "id": 25,
+  "artist": "Eric Clapton",
+  "title": "Unplugged",
+  "category": "Pop, R&B & indie",
+  "notes": "",
+  "needsCheck": false,
+  "art": "art-025.jpg"
+ },
+ {
+  "id": 26,
+  "artist": "Ezra Collective",
+  "title": "Dance, No One's Watching",
+  "category": "Jazz",
+  "notes": "",
+  "needsCheck": false,
+  "art": "art-026.jpg"
+ },
+ {
+  "id": 27,
+  "artist": "Ezra Collective",
+  "title": "Here Because of Hope (Japan edition)",
+  "category": "Jazz",
+  "notes": "2026, with obi",
+  "needsCheck": false,
+  "art": "art-027.jpg"
+ },
+ {
+  "id": 28,
+  "artist": "Ezra Collective",
+  "title": "Here Because of Hope (translucent white)",
+  "category": "Jazz",
+  "notes": "2026, Partisan",
+  "needsCheck": false,
+  "art": "art-028.jpg"
+ },
+ {
+  "id": 29,
+  "artist": "FKJ",
+  "title": "22_23 Live Sessions",
+  "category": "Hip-hop, electronic & other",
+  "notes": "2LP, 2025",
+  "needsCheck": false,
+  "art": "art-029.jpg"
+ },
+ {
+  "id": 30,
+  "artist": "FKJ",
+  "title": "Tyber",
+  "category": "Hip-hop, electronic & other",
+  "notes": "2026, Japan edition with obi",
+  "needsCheck": false,
+  "art": "art-030.jpg"
+ },
+ {
+  "id": 31,
+  "artist": "FKJ & Yussef Dayes",
+  "title": "Live From The Greenhouse",
+  "category": "Hip-hop, electronic & other",
+  "notes": "Improvised session, 2026",
+  "needsCheck": false,
+  "art": "art-031.jpg"
+ },
+ {
+  "id": 32,
+  "artist": "Frank Sinatra, Count Basie & Duke Ellington",
+  "title": "The Giants of Jazz",
+  "category": "Jazz",
+  "notes": "",
+  "needsCheck": false,
+  "art": null
+ },
+ {
+  "id": 33,
+  "artist": "fred again..",
+  "title": "ten days",
+  "category": "Hip-hop, electronic & other",
+  "notes": "",
+  "needsCheck": false,
+  "art": "art-033.jpg"
+ },
+ {
+  "id": 34,
+  "artist": "Fujii Kaze",
+  "title": "Best of Fujii Kaze 2020–2024",
+  "category": "Japanese pop, city pop & fusion",
+  "notes": "2024 vinyl compilation. Cover identified by the owner, not matched independently",
+  "needsCheck": true,
+  "art": null
+ },
+ {
+  "id": 35,
+  "artist": "Fujii Kaze",
+  "title": "Prema",
+  "category": "Japanese pop, city pop & fusion",
+  "notes": "2025",
+  "needsCheck": false,
+  "art": "art-035.jpg"
+ },
+ {
+  "id": 36,
+  "artist": "Gorillaz",
+  "title": "Demon Days Live from the Apollo Theater",
+  "category": "Pop, R&B & indie",
+  "notes": "",
+  "needsCheck": false,
+  "art": "art-036.jpg"
+ },
+ {
+  "id": 37,
+  "artist": "Harry Styles",
+  "title": "Kiss All the Time. Disco, Occasionally",
+  "category": "Pop, R&B & indie",
+  "notes": "2026",
+  "needsCheck": false,
+  "art": "art-037.jpg"
+ },
+ {
+  "id": 38,
+  "artist": "Hiroshi Fukumura Quintet",
+  "title": "Hiroshi Fukumura Quintet",
+  "category": "Japanese jazz",
+  "notes": "TBM-19, with Shigeharu Mukai. 180g reissue with obi",
+  "needsCheck": false,
+  "art": null
+ },
+ {
+  "id": 39,
+  "artist": "Isao Suzuki",
+  "title": "Blue City",
+  "category": "Japanese jazz",
+  "notes": "",
+  "needsCheck": false,
+  "art": "art-039.jpg"
+ },
+ {
+  "id": 40,
+  "artist": "Isao Suzuki",
+  "title": "My Spare Time",
+  "category": "Japanese jazz",
+  "notes": "Victor, 2026",
+  "needsCheck": false,
+  "art": "art-040.jpg"
+ },
+ {
+  "id": 41,
+  "artist": "Isao Suzuki",
+  "title": "String Band Featuring Isao Suzuki",
+  "category": "Japanese jazz",
+  "notes": "Original pressing, Flying Disk, 1978",
+  "needsCheck": false,
+  "art": null
+ },
+ {
+  "id": 42,
+  "artist": "Isao Suzuki & New Family",
+  "title": "The Thing",
+  "category": "Japanese jazz",
+  "notes": "1979, with obi",
+  "needsCheck": false,
+  "art": "art-042.jpg"
+ },
+ {
+  "id": 43,
+  "artist": "Isao Suzuki Trio/Quartet",
+  "title": "Blow Up",
+  "category": "Japanese jazz",
+  "notes": "TBM-15, 1973, with obi",
+  "needsCheck": false,
+  "art": null
+ },
+ {
+  "id": 44,
+  "artist": "Jack Johnson",
+  "title": "En Concert",
+  "category": "Pop, R&B & indie",
+  "notes": "",
+  "needsCheck": false,
+  "art": "art-044.jpg"
+ },
+ {
+  "id": 45,
+  "artist": "James Blunt",
+  "title": "Back to Bedlam",
+  "category": "Pop, R&B & indie",
+  "notes": "20th Anniversary",
+  "needsCheck": false,
+  "art": "art-045.jpg"
+ },
+ {
+  "id": 46,
+  "artist": "Jamie xx",
+  "title": "In Waves",
+  "category": "Hip-hop, electronic & other",
+  "notes": "",
+  "needsCheck": false,
+  "art": "art-046.jpg"
+ },
+ {
+  "id": 47,
+  "artist": "Jamiroquai",
+  "title": "High Times: Singles 1992–2006",
+  "category": "Pop, R&B & indie",
+  "notes": "",
+  "needsCheck": false,
+  "art": "art-047.jpg"
+ },
+ {
+  "id": 48,
+  "artist": "John Coltrane",
+  "title": "A Love Supreme",
+  "category": "Jazz",
+  "notes": "Impulse!",
+  "needsCheck": false,
+  "art": "art-048.jpg"
+ },
+ {
+  "id": 49,
+  "artist": "John Mayer",
+  "title": "Heavier Things",
+  "category": "Pop, R&B & indie",
+  "notes": "",
+  "needsCheck": false,
+  "art": "art-049.jpg"
+ },
+ {
+  "id": 50,
+  "artist": "John Mayer",
+  "title": "Sob Rock",
+  "category": "Pop, R&B & indie",
+  "notes": "Read from the spine, not searched",
+  "needsCheck": true,
+  "art": "art-050.jpg"
+ },
+ {
+  "id": 51,
+  "artist": "John Mayer",
+  "title": "Where the Light Is: Live in Los Angeles",
+  "category": "Pop, R&B & indie",
+  "notes": "",
+  "needsCheck": false,
+  "art": null
+ },
+ {
+  "id": 52,
+  "artist": "Junko Ohashi",
+  "title": "Magical",
+  "category": "Japanese pop, city pop & fusion",
+  "notes": "Cobalt blue 2LP reissue of the 1984 album, with obi",
+  "needsCheck": false,
+  "art": "art-052.jpg"
+ },
+ {
+  "id": 53,
+  "artist": "kanekoayano",
+  "title": "石の糸",
+  "category": "Japanese pop, city pop & fusion",
+  "notes": "LP, May 2025",
+  "needsCheck": false,
+  "art": "art-053.jpg"
+ },
+ {
+  "id": 54,
+  "artist": "Kings of Convenience",
+  "title": "Riot on an Empty Street",
+  "category": "Pop, R&B & indie",
+  "notes": "2004 album",
+  "needsCheck": false,
+  "art": "art-054.jpg"
+ },
+ {
+  "id": 55,
+  "artist": "Kirinji",
+  "title": "Cherish",
+  "category": "Japanese pop, city pop & fusion",
+  "notes": "2019",
+  "needsCheck": false,
+  "art": "art-055.jpg"
+ },
+ {
+  "id": 56,
+  "artist": "Kirinji",
+  "title": "Fine",
+  "category": "Japanese pop, city pop & fusion",
+  "notes": "2001",
+  "needsCheck": false,
+  "art": "art-056.jpg"
+ },
+ {
+  "id": 57,
+  "artist": "Kirinji",
+  "title": "For Beautiful Human Life",
+  "category": "Japanese pop, city pop & fusion",
+  "notes": "2003",
+  "needsCheck": false,
+  "art": "art-057.jpg"
+ },
+ {
+  "id": 58,
+  "artist": "Kirinji",
+  "title": "Melancholy Mellow I",
+  "category": "Japanese pop, city pop & fusion",
+  "notes": "1998–2002 compilation",
+  "needsCheck": false,
+  "art": "art-058.jpg"
+ },
+ {
+  "id": 59,
+  "artist": "Kirinji",
+  "title": "Omnibus",
+  "category": "Japanese pop, city pop & fusion",
+  "notes": "2002",
+  "needsCheck": false,
+  "art": "art-059.jpg"
+ },
+ {
+  "id": 60,
+  "artist": "Kirinji",
+  "title": "Steppin' Out",
+  "category": "Japanese pop, city pop & fusion",
+  "notes": "2023",
+  "needsCheck": false,
+  "art": "art-060.jpg"
+ },
+ {
+  "id": 61,
+  "artist": "Kokoroko",
+  "title": "Could We Be More",
+  "category": "Jazz",
+  "notes": "Brownswood",
+  "needsCheck": false,
+  "art": "art-061.jpg"
+ },
+ {
+  "id": 62,
+  "artist": "La La Land",
+  "title": "Original soundtrack",
+  "category": "Pop, R&B & indie",
+  "notes": "Edition not confirmed",
+  "needsCheck": true,
+  "art": "art-062.jpg"
+ },
+ {
+  "id": 63,
+  "artist": "Lamp",
+  "title": "東京ユウトピア通信",
+  "category": "Japanese pop, city pop & fusion",
+  "notes": "Read from the spine, not searched",
+  "needsCheck": true,
+  "art": "art-063.jpg"
+ },
+ {
+  "id": 64,
+  "artist": "Laufey",
+  "title": "A Matter of Time",
+  "category": "Pop, R&B & indie",
+  "notes": "",
+  "needsCheck": false,
+  "art": "art-064.jpg"
+ },
+ {
+  "id": 65,
+  "artist": "Laufey",
+  "title": "A Matter of Time: Live at Madison Square Garden",
+  "category": "Pop, R&B & indie",
+  "notes": "Record Store Day 2026, Big Apple Red vinyl",
+  "needsCheck": false,
+  "art": "art-065.jpg"
+ },
+ {
+  "id": 66,
+  "artist": "Laufey",
+  "title": "A Matter of Time: The Final Hour",
+  "category": "Pop, R&B & indie",
+  "notes": "2LP, 2026",
+  "needsCheck": false,
+  "art": "art-066.jpg"
+ },
+ {
+  "id": 67,
+  "artist": "Laufey",
+  "title": "A Night at the Symphony",
+  "category": "Pop, R&B & indie",
+  "notes": "Live with the Iceland Symphony Orchestra",
+  "needsCheck": false,
+  "art": "art-067.jpg"
+ },
+ {
+  "id": 68,
+  "artist": "Laufey",
+  "title": "A Night at the Symphony: Hollywood Bowl",
+  "category": "Pop, R&B & indie",
+  "notes": "Live with the LA Philharmonic",
+  "needsCheck": false,
+  "art": "art-068.jpg"
+ },
+ {
+  "id": 69,
+  "artist": "Laufey",
+  "title": "A Very Laufey Holiday: The Santa Claus Is Comin' to Town Edition",
+  "category": "Christmas",
+  "notes": "7-inch single",
+  "needsCheck": false,
+  "art": "art-069.jpg"
+ },
+ {
+  "id": 70,
+  "artist": "Laufey",
+  "title": "Bewitched: The Goddess Edition",
+  "category": "Pop, R&B & indie",
+  "notes": "",
+  "needsCheck": false,
+  "art": "art-070.jpg"
+ },
+ {
+  "id": 71,
+  "artist": "Laufey",
+  "title": "Everything I Know About Love",
+  "category": "Pop, R&B & indie",
+  "notes": "",
+  "needsCheck": false,
+  "art": "art-071.jpg"
+ },
+ {
+  "id": 72,
+  "artist": "Laufey",
+  "title": "Typical of Me",
+  "category": "Pop, R&B & indie",
+  "notes": "Debut EP",
+  "needsCheck": false,
+  "art": "art-072.jpg"
+ },
+ {
+  "id": 73,
+  "artist": "Leon Bridges",
+  "title": "Coming Home",
+  "category": "Pop, R&B & indie",
+  "notes": "",
+  "needsCheck": false,
+  "art": "art-073.jpg"
+ },
+ {
+  "id": 74,
+  "artist": "Leon Bridges",
+  "title": "Leon",
+  "category": "Pop, R&B & indie",
+  "notes": "",
+  "needsCheck": false,
+  "art": "art-074.jpg"
+ },
+ {
+  "id": 75,
+  "artist": "Loaded Honey",
+  "title": "Love Made Trees",
+  "category": "Pop, R&B & indie",
+  "notes": "Vetra, VET001, 2025",
+  "needsCheck": false,
+  "art": "art-075.jpg"
+ },
+ {
+  "id": 76,
+  "artist": "Louis Armstrong & Duke Ellington",
+  "title": "The Great Reunion of Louis Armstrong & Duke Ellington",
+  "category": "Jazz",
+  "notes": "Roulette",
+  "needsCheck": false,
+  "art": "art-076.jpg"
+ },
+ {
+  "id": 77,
+  "artist": "Mariya Takeuchi",
+  "title": "Variety",
+  "category": "Japanese pop, city pop & fusion",
+  "notes": "1984, Moon Records. Edition not confirmed",
+  "needsCheck": true,
+  "art": "art-077.jpg"
+ },
+ {
+  "id": 78,
+  "artist": "Masaru Imada Quartet",
+  "title": "Now!!",
+  "category": "Japanese jazz",
+  "notes": "TBM-2, 1970. 180g reissue with obi",
+  "needsCheck": false,
+  "art": "art-078.jpg"
+ },
+ {
+  "id": 79,
+  "artist": "Masaru Imada Trio +2",
+  "title": "Green Caterpillar",
+  "category": "Japanese jazz",
+  "notes": "TBM-39. 180g reissue with obi",
+  "needsCheck": false,
+  "art": "art-079.jpg"
+ },
+ {
+  "id": 80,
+  "artist": "Miki Matsubara",
+  "title": "Pocket Park",
+  "category": "Japanese pop, city pop & fusion",
+  "notes": "With obi",
+  "needsCheck": false,
+  "art": "art-080.jpg"
+ },
+ {
+  "id": 81,
+  "artist": "Miles Davis",
+  "title": "Cookin'",
+  "category": "Jazz",
+  "notes": "Original pressing",
+  "needsCheck": false,
+  "art": "art-081.jpg"
+ },
+ {
+  "id": 82,
+  "artist": "Miles Davis",
+  "title": "E.S.P.",
+  "category": "Jazz",
+  "notes": "",
+  "needsCheck": false,
+  "art": "art-082.jpg"
+ },
+ {
+  "id": 83,
+  "artist": "Miles Davis",
+  "title": "Kind of Blue",
+  "category": "Jazz",
+  "notes": "",
+  "needsCheck": false,
+  "art": "art-083.jpg"
+ },
+ {
+  "id": 84,
+  "artist": "Miles Davis",
+  "title": "Miles in Tokyo",
+  "category": "Jazz",
+  "notes": "1964, with Sam Rivers, Herbie Hancock, Ron Carter and Tony Williams",
+  "needsCheck": false,
+  "art": "art-084.jpg"
+ },
+ {
+  "id": 85,
+  "artist": "Miles Davis",
+  "title": "Sketches of Spain",
+  "category": "Jazz",
+  "notes": "",
+  "needsCheck": false,
+  "art": "art-085.jpg"
+ },
+ {
+  "id": 86,
+  "artist": "Miles Davis",
+  "title": "The Prestige Recordings",
+  "category": "Jazz",
+  "notes": "Box set",
+  "needsCheck": false,
+  "art": "art-086.jpg"
+ },
+ {
+  "id": 87,
+  "artist": "Miles Davis & John Coltrane",
+  "title": "The Final Tour: Copenhagen, March 24, 1960",
+  "category": "Jazz",
+  "notes": "Columbia Legacy, 2018, first vinyl issue",
+  "needsCheck": false,
+  "art": null
+ },
+ {
+  "id": 88,
+  "artist": "Norah Jones",
+  "title": "I Dream of Christmas",
+  "category": "Christmas",
+  "notes": "Deluxe",
+  "needsCheck": false,
+  "art": "art-088.jpg"
+ },
+ {
+  "id": 89,
+  "artist": "Nujabes",
+  "title": "Modal Soul",
+  "category": "Hip-hop, electronic & other",
+  "notes": "",
+  "needsCheck": false,
+  "art": "art-089.jpg"
+ },
+ {
+  "id": 90,
+  "artist": "Olivia Dean",
+  "title": "Live at Eventim Apollo",
+  "category": "Pop, R&B & indie",
+  "notes": "",
+  "needsCheck": false,
+  "art": "art-090.jpg"
+ },
+ {
+  "id": 91,
+  "artist": "Olivia Dean",
+  "title": "The Art of Loving",
+  "category": "Pop, R&B & indie",
+  "notes": "Alternate cover. Which alt edition is not confirmed",
+  "needsCheck": true,
+  "art": "art-091.jpg"
+ },
+ {
+  "id": 92,
+  "artist": "Paul Simon",
+  "title": "Negotiations and Love Songs 1971–1986",
+  "category": "Pop, R&B & indie",
+  "notes": "Read from the spine, partly hidden",
+  "needsCheck": true,
+  "art": "art-092.jpg"
+ },
+ {
+  "id": 93,
+  "artist": "Phoenix",
+  "title": "Alphabetical",
+  "category": "Pop, R&B & indie",
+  "notes": "Silver vinyl, read from the cover sticker",
+  "needsCheck": true,
+  "art": "art-093.jpg"
+ },
+ {
+  "id": 94,
+  "artist": "Phoenix",
+  "title": "United",
+  "category": "Pop, R&B & indie",
+  "notes": "Crystal clear vinyl, read from the cover sticker",
+  "needsCheck": true,
+  "art": "art-094.jpg"
+ },
+ {
+  "id": 95,
+  "artist": "RAYE",
+  "title": "This Music May Contain Hope.",
+  "category": "Pop, R&B & indie",
+  "notes": "2026, 2LP",
+  "needsCheck": false,
+  "art": "art-095.jpg"
+ },
+ {
+  "id": 96,
+  "artist": "Rogê",
+  "title": "Curyman II",
+  "category": "Pop, R&B & indie",
+  "notes": "Diamond West, 2024",
+  "needsCheck": false,
+  "art": "art-096.jpg"
+ },
+ {
+  "id": 97,
+  "artist": "Ryo Fukui",
+  "title": "A Letter from Slowboat",
+  "category": "Japanese jazz",
+  "notes": "His final album, recorded 2015",
+  "needsCheck": false,
+  "art": "art-097.jpg"
+ },
+ {
+  "id": 98,
+  "artist": "Ryo Fukui",
+  "title": "Mellow Dream",
+  "category": "Japanese jazz",
+  "notes": "",
+  "needsCheck": false,
+  "art": "art-098.jpg"
+ },
+ {
+  "id": 99,
+  "artist": "Ryo Fukui",
+  "title": "My Favorite Tune",
+  "category": "Japanese jazz",
+  "notes": "",
+  "needsCheck": false,
+  "art": "art-099.jpg"
+ },
+ {
+  "id": 100,
+  "artist": "Ryo Fukui",
+  "title": "Ryo Fukui in New York",
+  "category": "Japanese jazz",
+  "notes": "",
+  "needsCheck": false,
+  "art": "art-100.jpg"
+ },
+ {
+  "id": 101,
+  "artist": "Ryo Fukui",
+  "title": "Scenery",
+  "category": "Japanese jazz",
+  "notes": "",
+  "needsCheck": false,
+  "art": "art-101.jpg"
+ },
+ {
+  "id": 102,
+  "artist": "Ryuichi Sakamoto",
+  "title": "Opus",
+  "category": "Hip-hop, electronic & other",
+  "notes": "",
+  "needsCheck": false,
+  "art": "art-102.jpg"
+ },
+ {
+  "id": 103,
+  "artist": "Samm Henshaw",
+  "title": "Honestly, It Could Be Worse",
+  "category": "Pop, R&B & indie",
+  "notes": "",
+  "needsCheck": false,
+  "art": "art-103.jpg"
+ },
+ {
+  "id": 104,
+  "artist": "She & Him",
+  "title": "A Very She & Him Christmas",
+  "category": "Christmas",
+  "notes": "",
+  "needsCheck": false,
+  "art": "art-104.jpg"
+ },
+ {
+  "id": 105,
+  "artist": "She & Him",
+  "title": "Volume One",
+  "category": "Pop, R&B & indie",
+  "notes": "",
+  "needsCheck": false,
+  "art": "art-105.jpg"
+ },
+ {
+  "id": 106,
+  "artist": "Stan Getz & Charlie Byrd",
+  "title": "Jazz Samba",
+  "category": "Jazz",
+  "notes": "",
+  "needsCheck": false,
+  "art": "art-106.jpg"
+ },
+ {
+  "id": 107,
+  "artist": "Stan Getz & João Gilberto",
+  "title": "Getz/Gilberto",
+  "category": "Jazz",
+  "notes": "",
+  "needsCheck": false,
+  "art": "art-107.jpg"
+ },
+ {
+  "id": 108,
+  "artist": "Taylor Swift",
+  "title": "Midnights",
+  "category": "Pop, R&B & indie",
+  "notes": "",
+  "needsCheck": false,
+  "art": "art-108.jpg"
+ },
+ {
+  "id": 109,
+  "artist": "Taylor Swift",
+  "title": "The Life of a Showgirl",
+  "category": "Pop, R&B & indie",
+  "notes": "",
+  "needsCheck": false,
+  "art": "art-109.jpg"
+ },
+ {
+  "id": 110,
+  "artist": "Taylor Swift",
+  "title": "The Tortured Poets Department",
+  "category": "Pop, R&B & indie",
+  "notes": "",
+  "needsCheck": false,
+  "art": "art-110.jpg"
+ },
+ {
+  "id": 111,
+  "artist": "Thee Sacred Souls",
+  "title": "Got a Story to Tell",
+  "category": "Pop, R&B & indie",
+  "notes": "",
+  "needsCheck": false,
+  "art": "art-111.jpg"
+ },
+ {
+  "id": 112,
+  "artist": "Thee Sacred Souls",
+  "title": "Thee Sacred Souls",
+  "category": "Pop, R&B & indie",
+  "notes": "Daptone, 2022",
+  "needsCheck": false,
+  "art": "art-112.jpg"
+ },
+ {
+  "id": 113,
+  "artist": "Thelonious Monk",
+  "title": "Monk's Dream",
+  "category": "Jazz",
+  "notes": "",
+  "needsCheck": false,
+  "art": "art-113.jpg"
+ },
+ {
+  "id": 114,
+  "artist": "Tsuyoshi Yamamoto Trio",
+  "title": "A Shade of Blue",
+  "category": "Japanese jazz",
+  "notes": "",
+  "needsCheck": false,
+  "art": "art-114.jpg"
+ },
+ {
+  "id": 115,
+  "artist": "Tsuyoshi Yamamoto Trio",
+  "title": "Misty",
+  "category": "Japanese jazz",
+  "notes": "TBM, 1974",
+  "needsCheck": false,
+  "art": "art-115.jpg"
+ },
+ {
+  "id": 116,
+  "artist": "Vince Guaraldi",
+  "title": "You're a Good Sport, Charlie Brown",
+  "category": "Jazz",
+  "notes": "Original soundtrack, 50th Anniversary Edition",
+  "needsCheck": false,
+  "art": "art-116.jpg"
+ },
+ {
+  "id": 117,
+  "artist": "Vince Guaraldi Trio",
+  "title": "A Charlie Brown Christmas",
+  "category": "Christmas",
+  "notes": "",
+  "needsCheck": false,
+  "art": "art-117.jpg"
+ },
+ {
+  "id": 118,
+  "artist": "Vince Guaraldi Trio",
+  "title": "In Color",
+  "category": "Jazz",
+  "notes": "",
+  "needsCheck": false,
+  "art": null
+ },
+ {
+  "id": 119,
+  "artist": "Vince Guaraldi Trio",
+  "title": "Jazz Impressions of A Boy Named Charlie Brown",
+  "category": "Jazz",
+  "notes": "",
+  "needsCheck": false,
+  "art": "art-119.jpg"
+ },
+ {
+  "id": 120,
+  "artist": "wave to earth",
+  "title": "play with earth! 0.03",
+  "category": "Pop, R&B & indie",
+  "notes": "2024 EP, blue vinyl",
+  "needsCheck": false,
+  "art": "art-120.jpg"
+ },
+ {
+  "id": 121,
+  "artist": "Yurie Kokubu",
+  "title": "Relief ~72 Hours",
+  "category": "Japanese pop, city pop & fusion",
+  "notes": "Great Tracks reissue, clear neon pink, with obi",
+  "needsCheck": false,
+  "art": "art-121.jpg"
+ },
+ {
+  "id": 122,
+  "artist": "The Yussef Dayes Experience",
+  "title": "Live From Mt. Fuji",
+  "category": "Jazz",
+  "notes": "Brownswood, 2026",
+  "needsCheck": false,
+  "art": null
+ }
+]
