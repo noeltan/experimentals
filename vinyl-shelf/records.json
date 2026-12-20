@@ -1,0 +1,1225 @@
+{
+ "built": "2026-10-21T11:42:25.403Z",
+ "records": [
+  {
+   "n": 1,
+   "artist": "A Tribe Called Quest",
+   "title": "The Low End Theory",
+   "category": "Hip-hop, electronic & other",
+   "notes": "",
+   "status": "Confirmed",
+   "art": "https://coverartarchive.org/release-group/c3733436-fcba-3c08-b082-d548df5c5139/front-500",
+   "artSource": "coverartarchive"
+  },
+  {
+   "n": 2,
+   "artist": "Bill Evans",
+   "title": "The Complete Village Vanguard Recordings, 1961",
+   "category": "Jazz",
+   "notes": "Box set",
+   "status": "Confirmed",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/dd/d0/1b/ddd01bf7-11c0-71e5-03c6-5f360ad906d5/06UMGIM17304.rgb.jpg/600x600bb.jpg",
+   "artSource": "itunes"
+  },
+  {
+   "n": 3,
+   "artist": "Carla Bruni",
+   "title": "Quelqu'un m'a dit",
+   "category": "Pop, R&B & indie",
+   "notes": "",
+   "status": "Confirmed",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/17/83/24/1783245e-02b3-7c02-eb06-03b1eee1e811/00602537871063.rgb.jpg/600x600bb.jpg",
+   "artSource": "itunes"
+  },
+  {
+   "n": 4,
+   "artist": "Carpenters",
+   "title": "Christmas Once More",
+   "category": "Christmas",
+   "notes": "A&M, 2024",
+   "status": "Confirmed",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/80/ab/80/80ab800a-3a68-7615-9b5b-3b7d198c7c55/24UMGIM86301.rgb.jpg/600x600bb.jpg",
+   "artSource": "itunes"
+  },
+  {
+   "n": 5,
+   "artist": "Casiopea",
+   "title": "Casiopea",
+   "category": "Japanese pop, city pop & fusion",
+   "notes": "Alfa, 1979. Clear orange reissue with obi",
+   "status": "Confirmed",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/22/3b/f9/223bf969-6836-e8f1-b1a6-8d785be61a16/4582290414218.jpg/600x600bb.jpg",
+   "artSource": "itunes"
+  },
+  {
+   "n": 6,
+   "artist": "Casiopea",
+   "title": "Golden Waves / Forbidden Fruits",
+   "category": "Japanese pop, city pop & fusion",
+   "notes": "Pony Canyon PCJA-00023, 12-inch single, 45 RPM, Japan 1997",
+   "status": "Confirmed",
+   "art": null,
+   "artSource": null
+  },
+  {
+   "n": 7,
+   "artist": "Casiopea",
+   "title": "Jive Jive",
+   "category": "Japanese pop, city pop & fusion",
+   "notes": "With obi",
+   "status": "Confirmed",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/77/ff/8a/77ff8acc-834c-f97e-4bec-19af01a9196f/4582290414034.jpg/600x600bb.jpg",
+   "artSource": "itunes"
+  },
+  {
+   "n": 8,
+   "artist": "Casiopea",
+   "title": "Mint Jams",
+   "category": "Japanese pop, city pop & fusion",
+   "notes": "1982, with obi",
+   "status": "Confirmed",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/b2/54/db/b254dbdb-0661-034e-7f7a-04fa43231531/4582290414003.jpg/600x600bb.jpg",
+   "artSource": "itunes"
+  },
+  {
+   "n": 9,
+   "artist": "Chaeyoung (TWICE)",
+   "title": "Lil Fantasy vol.1",
+   "category": "Pop, R&B & indie",
+   "notes": "JYP, 2025",
+   "status": "Confirmed",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/91/d5/b9/91d5b911-655b-92c4-b399-939ea1e09be5/8809928955278_Cover.jpg/600x600bb.jpg",
+   "artSource": "itunes"
+  },
+  {
+   "n": 10,
+   "artist": "Chappell Roan",
+   "title": "The Rise and Fall of a Midwest Princess",
+   "category": "Pop, R&B & indie",
+   "notes": "",
+   "status": "Confirmed",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/42/a0/c5/42a0c5e6-6b98-f1f9-7d6b-6d6c61aba562/23UMGIM84225.rgb.jpg/600x600bb.jpg",
+   "artSource": "itunes"
+  },
+  {
+   "n": 11,
+   "artist": "Charles Mingus",
+   "title": "Town Hall Concert 1964 Vol. 1",
+   "category": "Jazz",
+   "notes": "",
+   "status": "Confirmed",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/0f/b8/ac/0fb8ac00-84b8-73fb-2a24-47a103c5bc98/129635.jpg/600x600bb.jpg",
+   "artSource": "itunes"
+  },
+  {
+   "n": 12,
+   "artist": "Charlie Lim",
+   "title": "Check-Hook",
+   "category": "Pop, R&B & indie",
+   "notes": "2018 album. Japan edition with obi",
+   "status": "Confirmed",
+   "art": "https://coverartarchive.org/release-group/fbd66ee0-da58-4a61-a534-a996c69f9957/front-500",
+   "artSource": "coverartarchive"
+  },
+  {
+   "n": 13,
+   "artist": "Chet Baker",
+   "title": "At George Jazzcafé, Arnhem 1983",
+   "category": "Jazz",
+   "notes": "Record Store Day, April 2026",
+   "status": "Confirmed",
+   "art": null,
+   "artSource": null
+  },
+  {
+   "n": 14,
+   "artist": "Chet Baker",
+   "title": "Chet Baker in New York",
+   "category": "Jazz",
+   "notes": "",
+   "status": "Confirmed",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/2e/c7/78/2ec778b4-152e-9f16-46fd-a39a758562bc/20CRGIM25371.rgb.jpg/600x600bb.jpg",
+   "artSource": "itunes"
+  },
+  {
+   "n": 15,
+   "artist": "Chet Baker",
+   "title": "Chet Baker in Tokyo: Four",
+   "category": "Jazz",
+   "notes": "King / Paddle Wheel, NAS-2090",
+   "status": "Confirmed",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/ab/53/28/ab5328ba-0f62-53a6-4f78-c93138e7cc73/859730742748.png/600x600bb.jpg",
+   "artSource": "itunes"
+  },
+  {
+   "n": 16,
+   "artist": "Chet Baker",
+   "title": "Chet Baker in Tokyo: Memories",
+   "category": "Jazz",
+   "notes": "King / Paddle Wheel",
+   "status": "Confirmed",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/27/0d/ab/270dabec-a63f-00f0-b919-7ea01d59a14c/00077779293254.rgb.jpg/600x600bb.jpg",
+   "artSource": "itunes"
+  },
+  {
+   "n": 17,
+   "artist": "Chet Baker",
+   "title": "Chet Baker Sings",
+   "category": "Jazz",
+   "notes": "",
+   "status": "Confirmed",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/2f/99/e5/2f99e569-3920-07ab-b29e-c2da9b50468d/16UMGIM49055.rgb.jpg/600x600bb.jpg",
+   "artSource": "itunes"
+  },
+  {
+   "n": 18,
+   "artist": "Chet Baker",
+   "title": "Cool Cat",
+   "category": "Jazz",
+   "notes": "",
+   "status": "Confirmed",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/a2/14/f7/a214f705-3b7d-996c-a407-be4115d2d7d5/195497301188.jpg/600x600bb.jpg",
+   "artSource": "itunes"
+  },
+  {
+   "n": 19,
+   "artist": "Chet Baker",
+   "title": "Live in Japan 1986 Sendai Vol. 1",
+   "category": "Jazz",
+   "notes": "",
+   "status": "Confirmed",
+   "art": null,
+   "artSource": null
+  },
+  {
+   "n": 20,
+   "artist": "Chet Baker",
+   "title": "Live in Japan 1986 Sendai Vol. 2",
+   "category": "Jazz",
+   "notes": "",
+   "status": "Confirmed",
+   "art": null,
+   "artSource": null
+  },
+  {
+   "n": 21,
+   "artist": "Childish Gambino",
+   "title": "Awaken, My Love!",
+   "category": "Pop, R&B & indie",
+   "notes": "",
+   "status": "Confirmed",
+   "art": "https://coverartarchive.org/release-group/fd817615-3d43-4f07-9509-d0a46b2bc278/front-500",
+   "artSource": "coverartarchive"
+  },
+  {
+   "n": 22,
+   "artist": "Edu Lobo",
+   "title": "Cantiga de Longe",
+   "category": "Pop, R&B & indie",
+   "notes": "",
+   "status": "Confirmed",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/9e/40/cc/9e40cc3d-ce13-3fb5-27fe-dd9758fe1f43/00602557498509.rgb.jpg/600x600bb.jpg",
+   "artSource": "itunes"
+  },
+  {
+   "n": 23,
+   "artist": "Ella Fitzgerald",
+   "title": "Ella Wishes You a Swinging Christmas",
+   "category": "Christmas",
+   "notes": "",
+   "status": "Confirmed",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/e1/f0/36/e1f03636-7d09-c37b-85f1-4a6097562d5c/06UMGIM12344.rgb.jpg/600x600bb.jpg",
+   "artSource": "itunes"
+  },
+  {
+   "n": 24,
+   "artist": "Epik High",
+   "title": "PUMP",
+   "category": "Pop, R&B & indie",
+   "notes": "Collector's Edition LP, 2024",
+   "status": "Confirmed",
+   "art": "https://coverartarchive.org/release-group/d4dec755-5758-4e36-8053-f83fa57ab0bb/front-500",
+   "artSource": "coverartarchive"
+  },
+  {
+   "n": 25,
+   "artist": "Eric Clapton",
+   "title": "Unplugged",
+   "category": "Pop, R&B & indie",
+   "notes": "",
+   "status": "Confirmed",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/4c/5b/17/4c5b1760-0131-ee21-94eb-ca4c28e7bbbb/603497907472.jpg/600x600bb.jpg",
+   "artSource": "itunes"
+  },
+  {
+   "n": 26,
+   "artist": "Ezra Collective",
+   "title": "Dance, No One's Watching",
+   "category": "Jazz",
+   "notes": "",
+   "status": "Confirmed",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/86/fd/10/86fd10b2-6f73-3c7a-9b9c-0c761a337541/0720841304906_Cover.jpg/600x600bb.jpg",
+   "artSource": "itunes"
+  },
+  {
+   "n": 27,
+   "artist": "Ezra Collective",
+   "title": "Here Because of Hope (Japan edition)",
+   "category": "Jazz",
+   "notes": "2026, with obi",
+   "status": "Confirmed",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/af/84/ba/af84ba41-bcb5-0002-26b6-0647fee2272e/0720841306900_Cover.jpg/600x600bb.jpg",
+   "artSource": "itunes"
+  },
+  {
+   "n": 28,
+   "artist": "Ezra Collective",
+   "title": "Here Because of Hope (translucent white)",
+   "category": "Jazz",
+   "notes": "2026, Partisan",
+   "status": "Confirmed",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/af/84/ba/af84ba41-bcb5-0002-26b6-0647fee2272e/0720841306900_Cover.jpg/600x600bb.jpg",
+   "artSource": "itunes"
+  },
+  {
+   "n": 29,
+   "artist": "FKJ",
+   "title": "22_23 Live Sessions",
+   "category": "Hip-hop, electronic & other",
+   "notes": "2LP, 2025",
+   "status": "Confirmed",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/5a/00/18/5a00183a-28f1-6ada-29ee-df80dcddf828/810090096261_Cover.jpg/600x600bb.jpg",
+   "artSource": "itunes"
+  },
+  {
+   "n": 30,
+   "artist": "FKJ",
+   "title": "Tyber",
+   "category": "Hip-hop, electronic & other",
+   "notes": "2026, Japan edition with obi",
+   "status": "Confirmed",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/00/3c/6a/003c6aa2-2433-d536-ceb1-8ca567ed98da/820233145626_Cover.jpg/600x600bb.jpg",
+   "artSource": "itunes"
+  },
+  {
+   "n": 31,
+   "artist": "FKJ & Yussef Dayes",
+   "title": "Live From The Greenhouse",
+   "category": "Hip-hop, electronic & other",
+   "notes": "Improvised session, 2026",
+   "status": "Confirmed",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/93/1d/db/931ddbc2-6904-57f7-ec16-c1bb8fbcb247/075597900033.jpg/600x600bb.jpg",
+   "artSource": "itunes"
+  },
+  {
+   "n": 32,
+   "artist": "Frank Sinatra, Count Basie & Duke Ellington",
+   "title": "The Giants of Jazz",
+   "category": "Jazz",
+   "notes": "",
+   "status": "Confirmed",
+   "art": null,
+   "artSource": null
+  },
+  {
+   "n": 33,
+   "artist": "fred again..",
+   "title": "ten days",
+   "category": "Hip-hop, electronic & other",
+   "notes": "",
+   "status": "Confirmed",
+   "art": "https://coverartarchive.org/release-group/48282ba2-a382-45ff-81bf-670565dd65de/front-500",
+   "artSource": "coverartarchive"
+  },
+  {
+   "n": 34,
+   "artist": "Fujii Kaze",
+   "title": "Best of Fujii Kaze 2020–2024",
+   "category": "Japanese pop, city pop & fusion",
+   "notes": "2024 vinyl compilation. Cover identified by the owner, not matched independently",
+   "status": "Check",
+   "art": null,
+   "artSource": null
+  },
+  {
+   "n": 35,
+   "artist": "Fujii Kaze",
+   "title": "Prema",
+   "category": "Japanese pop, city pop & fusion",
+   "notes": "2025",
+   "status": "Confirmed",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/66/16/6a/66166a67-597d-5444-4983-9c7701ec6b54/25UMGIM80468.rgb.jpg/600x600bb.jpg",
+   "artSource": "itunes"
+  },
+  {
+   "n": 36,
+   "artist": "Gorillaz",
+   "title": "Demon Days Live from the Apollo Theater",
+   "category": "Pop, R&B & indie",
+   "notes": "",
+   "status": "Confirmed",
+   "art": "https://coverartarchive.org/release-group/081d4d35-3698-4057-9db8-01da2f58ce8a/front-500",
+   "artSource": "coverartarchive"
+  },
+  {
+   "n": 37,
+   "artist": "Harry Styles",
+   "title": "Kiss All the Time. Disco, Occasionally",
+   "category": "Pop, R&B & indie",
+   "notes": "2026",
+   "status": "Confirmed",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/07/41/6a/07416a78-38b9-2d47-7ce8-8a52a44c510f/196874010112.jpg/600x600bb.jpg",
+   "artSource": "itunes"
+  },
+  {
+   "n": 38,
+   "artist": "Hiroshi Fukumura Quintet",
+   "title": "Hiroshi Fukumura Quintet",
+   "category": "Japanese jazz",
+   "notes": "TBM-19, with Shigeharu Mukai. 180g reissue with obi",
+   "status": "Confirmed",
+   "art": null,
+   "artSource": null
+  },
+  {
+   "n": 39,
+   "artist": "Isao Suzuki",
+   "title": "Blue City",
+   "category": "Japanese jazz",
+   "notes": "",
+   "status": "Confirmed",
+   "art": "https://coverartarchive.org/release-group/15bb4154-037e-464b-aaac-7183beb5ade9/front-500",
+   "artSource": "coverartarchive"
+  },
+  {
+   "n": 40,
+   "artist": "Isao Suzuki",
+   "title": "My Spare Time",
+   "category": "Japanese jazz",
+   "notes": "Victor, 2026",
+   "status": "Confirmed",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/d3/9f/9e/d39f9ed6-f5c7-5e8e-bc62-8ead6dacb0d9/VEATP-45021.jpg/600x600bb.jpg",
+   "artSource": "itunes"
+  },
+  {
+   "n": 41,
+   "artist": "Isao Suzuki",
+   "title": "String Band Featuring Isao Suzuki",
+   "category": "Japanese jazz",
+   "notes": "Original pressing, Flying Disk, 1978",
+   "status": "Confirmed",
+   "art": null,
+   "artSource": null
+  },
+  {
+   "n": 42,
+   "artist": "Isao Suzuki & New Family",
+   "title": "The Thing",
+   "category": "Japanese jazz",
+   "notes": "1979, with obi",
+   "status": "Confirmed",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/a9/bd/5a/a9bd5a92-8a9e-d9d9-055e-ba0e1061b515/VEATP-45388.jpg/600x600bb.jpg",
+   "artSource": "itunes"
+  },
+  {
+   "n": 43,
+   "artist": "Isao Suzuki Trio/Quartet",
+   "title": "Blow Up",
+   "category": "Japanese jazz",
+   "notes": "TBM-15, 1973, with obi",
+   "status": "Confirmed",
+   "art": null,
+   "artSource": null
+  },
+  {
+   "n": 44,
+   "artist": "Jack Johnson",
+   "title": "En Concert",
+   "category": "Pop, R&B & indie",
+   "notes": "",
+   "status": "Confirmed",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/98/19/37/9819379c-b927-7a2c-cf92-cba64255ab4a/00602537868735.rgb.jpg/600x600bb.jpg",
+   "artSource": "itunes"
+  },
+  {
+   "n": 45,
+   "artist": "James Blunt",
+   "title": "Back to Bedlam",
+   "category": "Pop, R&B & indie",
+   "notes": "20th Anniversary",
+   "status": "Confirmed",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/32/bf/13/32bf1302-fbfe-945a-44bc-c0aeaee12711/075678375224.jpg/600x600bb.jpg",
+   "artSource": "itunes"
+  },
+  {
+   "n": 46,
+   "artist": "Jamie xx",
+   "title": "In Waves",
+   "category": "Hip-hop, electronic & other",
+   "notes": "",
+   "status": "Confirmed",
+   "art": "https://coverartarchive.org/release-group/1668c806-5c28-4655-89a2-f1f7bc786084/front-500",
+   "artSource": "coverartarchive"
+  },
+  {
+   "n": 47,
+   "artist": "Jamiroquai",
+   "title": "High Times: Singles 1992–2006",
+   "category": "Pop, R&B & indie",
+   "notes": "",
+   "status": "Confirmed",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/89/b0/a9/89b0a987-0035-d2bd-6bd2-8db8a5866794/196589415295.jpg/600x600bb.jpg",
+   "artSource": "itunes"
+  },
+  {
+   "n": 48,
+   "artist": "John Coltrane",
+   "title": "A Love Supreme",
+   "category": "Jazz",
+   "notes": "Impulse!",
+   "status": "Confirmed",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/e5/24/aa/e524aacd-467b-66f3-8931-0fcd6750a4b9/08UMGIM07914.rgb.jpg/600x600bb.jpg",
+   "artSource": "itunes"
+  },
+  {
+   "n": 49,
+   "artist": "John Mayer",
+   "title": "Heavier Things",
+   "category": "Pop, R&B & indie",
+   "notes": "",
+   "status": "Confirmed",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music/df/0a/be/mzi.bwiyzxrl.jpg/600x600bb.jpg",
+   "artSource": "itunes"
+  },
+  {
+   "n": 50,
+   "artist": "John Mayer",
+   "title": "Sob Rock",
+   "category": "Pop, R&B & indie",
+   "notes": "Read from the spine, not searched",
+   "status": "Check",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/85/59/19/8559195a-a163-60db-c61f-82a8d80ae3f9/886449482177.jpg/600x600bb.jpg",
+   "artSource": "itunes"
+  },
+  {
+   "n": 51,
+   "artist": "John Mayer",
+   "title": "Where the Light Is: Live in Los Angeles",
+   "category": "Pop, R&B & indie",
+   "notes": "",
+   "status": "Confirmed",
+   "art": null,
+   "artSource": null
+  },
+  {
+   "n": 52,
+   "artist": "Junko Ohashi",
+   "title": "Magical",
+   "category": "Japanese pop, city pop & fusion",
+   "notes": "Cobalt blue 2LP reissue of the 1984 album, with obi",
+   "status": "Confirmed",
+   "art": "https://coverartarchive.org/release-group/db9f56f6-c9c5-41ca-9778-98f501c60414/front-500",
+   "artSource": "coverartarchive"
+  },
+  {
+   "n": 53,
+   "artist": "kanekoayano",
+   "title": "石の糸",
+   "category": "Japanese pop, city pop & fusion",
+   "notes": "LP, May 2025",
+   "status": "Confirmed",
+   "art": "https://coverartarchive.org/release-group/9622a2b3-e4af-4cce-9c96-593f6aa07649/front-500",
+   "artSource": "coverartarchive"
+  },
+  {
+   "n": 54,
+   "artist": "Kings of Convenience",
+   "title": "Riot on an Empty Street",
+   "category": "Pop, R&B & indie",
+   "notes": "2004 album",
+   "status": "Confirmed",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music113/v4/52/e5/ec/52e5ec04-af21-0479-56b1-436bdfae19b0/5400863121907_cover.jpg/600x600bb.jpg",
+   "artSource": "itunes"
+  },
+  {
+   "n": 55,
+   "artist": "Kirinji",
+   "title": "Cherish",
+   "category": "Japanese pop, city pop & fusion",
+   "notes": "2019",
+   "status": "Confirmed",
+   "art": "https://coverartarchive.org/release-group/e1ca7e16-5070-4b20-9121-25373c4b6c7c/front-500",
+   "artSource": "coverartarchive"
+  },
+  {
+   "n": 56,
+   "artist": "Kirinji",
+   "title": "Fine",
+   "category": "Japanese pop, city pop & fusion",
+   "notes": "2001",
+   "status": "Confirmed",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music71/v4/1b/b8/66/1bb8666d-8e80-a7bc-b9fd-54016f98c4cd/dj.tplhlfam.jpg/600x600bb.jpg",
+   "artSource": "itunes"
+  },
+  {
+   "n": 57,
+   "artist": "Kirinji",
+   "title": "For Beautiful Human Life",
+   "category": "Japanese pop, city pop & fusion",
+   "notes": "2003",
+   "status": "Confirmed",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music118/v4/96/77/f1/9677f1be-3f40-bd35-eaa6-c39b74d031af/00600406359520.rgb.jpg/600x600bb.jpg",
+   "artSource": "itunes"
+  },
+  {
+   "n": 58,
+   "artist": "Kirinji",
+   "title": "Melancholy Mellow I",
+   "category": "Japanese pop, city pop & fusion",
+   "notes": "1998–2002 compilation",
+   "status": "Confirmed",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/28/40/9b/28409b28-76bb-7c13-4e45-a949dcf242f1/COCP-40553.jpg/600x600bb.jpg",
+   "artSource": "itunes"
+  },
+  {
+   "n": 59,
+   "artist": "Kirinji",
+   "title": "Omnibus",
+   "category": "Japanese pop, city pop & fusion",
+   "notes": "2002",
+   "status": "Confirmed",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music3/v4/31/04/7b/31047b96-4fec-eba0-52f6-a11165851222/dj.zsejuqun.jpg/600x600bb.jpg",
+   "artSource": "itunes"
+  },
+  {
+   "n": 60,
+   "artist": "Kirinji",
+   "title": "Steppin' Out",
+   "category": "Japanese pop, city pop & fusion",
+   "notes": "2023",
+   "status": "Confirmed",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/4b/90/49/4b904958-b025-4452-9bad-1781836784e6/4571389908790_cover.jpg/600x600bb.jpg",
+   "artSource": "itunes"
+  },
+  {
+   "n": 61,
+   "artist": "Kokoroko",
+   "title": "Could We Be More",
+   "category": "Jazz",
+   "notes": "Brownswood",
+   "status": "Confirmed",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/1c/10/12/1c101284-5781-406d-f456-5855551c036d/5060180325343.jpg/600x600bb.jpg",
+   "artSource": "itunes"
+  },
+  {
+   "n": 62,
+   "artist": "La La Land",
+   "title": "Original soundtrack",
+   "category": "Pop, R&B & indie",
+   "notes": "Edition not confirmed",
+   "status": "Check",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/bb/47/a3/bb47a36e-57b8-9260-f9a4-d09851145c45/00602557100556.rgb.jpg/600x600bb.jpg",
+   "artSource": "override"
+  },
+  {
+   "n": 63,
+   "artist": "Lamp",
+   "title": "東京ユウトピア通信",
+   "category": "Japanese pop, city pop & fusion",
+   "notes": "Read from the spine, not searched",
+   "status": "Check",
+   "art": "https://coverartarchive.org/release-group/eb5d0d83-c5ca-42c6-b896-9d8318bf00fb/front-500",
+   "artSource": "coverartarchive"
+  },
+  {
+   "n": 64,
+   "artist": "Laufey",
+   "title": "A Matter of Time",
+   "category": "Pop, R&B & indie",
+   "notes": "",
+   "status": "Confirmed",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/59/46/5f/59465f0d-a8e7-359d-05b9-788541120359/199538409437.jpg/600x600bb.jpg",
+   "artSource": "itunes"
+  },
+  {
+   "n": 65,
+   "artist": "Laufey",
+   "title": "A Matter of Time: Live at Madison Square Garden",
+   "category": "Pop, R&B & indie",
+   "notes": "Record Store Day 2026, Big Apple Red vinyl",
+   "status": "Confirmed",
+   "art": "https://coverartarchive.org/release-group/152c6b72-c25f-48ba-b392-11cf347d73c0/front-500",
+   "artSource": "coverartarchive"
+  },
+  {
+   "n": 66,
+   "artist": "Laufey",
+   "title": "A Matter of Time: The Final Hour",
+   "category": "Pop, R&B & indie",
+   "notes": "2LP, 2026",
+   "status": "Confirmed",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/0b/0c/d2/0b0cd24b-2d37-beaa-ff51-f51e7c1f6b4f/820233112932.jpg/600x600bb.jpg",
+   "artSource": "itunes"
+  },
+  {
+   "n": 67,
+   "artist": "Laufey",
+   "title": "A Night at the Symphony",
+   "category": "Pop, R&B & indie",
+   "notes": "Live with the Iceland Symphony Orchestra",
+   "status": "Confirmed",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/52/c8/1c/52c81c0f-0cf3-b042-56fb-fa8c3125e840/197188069841.jpg/600x600bb.jpg",
+   "artSource": "itunes"
+  },
+  {
+   "n": 68,
+   "artist": "Laufey",
+   "title": "A Night at the Symphony: Hollywood Bowl",
+   "category": "Pop, R&B & indie",
+   "notes": "Live with the LA Philharmonic",
+   "status": "Confirmed",
+   "art": "https://coverartarchive.org/release-group/ad1cdf32-2ada-4b4b-a3f7-755ac76e742d/front-500",
+   "artSource": "coverartarchive"
+  },
+  {
+   "n": 69,
+   "artist": "Laufey",
+   "title": "A Very Laufey Holiday: The Santa Claus Is Comin' to Town Edition",
+   "category": "Christmas",
+   "notes": "7-inch single",
+   "status": "Confirmed",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/33/de/cd/33decdc6-7774-ab8e-637a-5cee9bac924e/199806150658.jpg/600x600bb.jpg",
+   "artSource": "itunes"
+  },
+  {
+   "n": 70,
+   "artist": "Laufey",
+   "title": "Bewitched: The Goddess Edition",
+   "category": "Pop, R&B & indie",
+   "notes": "",
+   "status": "Confirmed",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/c1/1e/b3/c11eb315-96ec-c2d7-3a02-54d4dac87ab9/198588234976.jpg/600x600bb.jpg",
+   "artSource": "itunes"
+  },
+  {
+   "n": 71,
+   "artist": "Laufey",
+   "title": "Everything I Know About Love",
+   "category": "Pop, R&B & indie",
+   "notes": "",
+   "status": "Confirmed",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/be/19/38/be19382b-c333-1fb0-b228-57c2c038ea2d/5056167176800_1.jpg/600x600bb.jpg",
+   "artSource": "itunes"
+  },
+  {
+   "n": 72,
+   "artist": "Laufey",
+   "title": "Typical of Me",
+   "category": "Pop, R&B & indie",
+   "notes": "Debut EP",
+   "status": "Confirmed",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/c0/3d/db/c03ddbaa-65fb-3e94-9c0b-83d0e49ef1b4/5056495307020_1.jpg/600x600bb.jpg",
+   "artSource": "itunes"
+  },
+  {
+   "n": 73,
+   "artist": "Leon Bridges",
+   "title": "Coming Home",
+   "category": "Pop, R&B & indie",
+   "notes": "",
+   "status": "Confirmed",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/27/37/70/273770eb-92ac-1d00-87e6-e0f5ec0e97ab/886445452204.jpg/600x600bb.jpg",
+   "artSource": "itunes"
+  },
+  {
+   "n": 74,
+   "artist": "Leon Bridges",
+   "title": "Leon",
+   "category": "Pop, R&B & indie",
+   "notes": "",
+   "status": "Confirmed",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/38/c5/a8/38c5a873-adcd-d70d-865b-2c8d69477687/196872348392.jpg/600x600bb.jpg",
+   "artSource": "itunes"
+  },
+  {
+   "n": 75,
+   "artist": "Loaded Honey",
+   "title": "Love Made Trees",
+   "category": "Pop, R&B & indie",
+   "notes": "Vetra, VET001, 2025",
+   "status": "Confirmed",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/6d/67/e6/6d67e6b2-4bb2-af3f-480a-a00ad0b9bffa/195081562940.jpg/600x600bb.jpg",
+   "artSource": "itunes"
+  },
+  {
+   "n": 76,
+   "artist": "Louis Armstrong & Duke Ellington",
+   "title": "The Great Reunion of Louis Armstrong & Duke Ellington",
+   "category": "Jazz",
+   "notes": "Roulette",
+   "status": "Confirmed",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/40/40/aa/4040aad6-6b09-c4ea-1112-9756846ee65b/825646223749.jpg/600x600bb.jpg",
+   "artSource": "override"
+  },
+  {
+   "n": 77,
+   "artist": "Mariya Takeuchi",
+   "title": "Variety",
+   "category": "Japanese pop, city pop & fusion",
+   "notes": "1984, Moon Records. Edition not confirmed",
+   "status": "Check",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/c9/8c/a6/c98ca691-2006-6116-81f6-52ec22f5e25c/825646183807.jpg/600x600bb.jpg",
+   "artSource": "override"
+  },
+  {
+   "n": 78,
+   "artist": "Masaru Imada Quartet",
+   "title": "Now!!",
+   "category": "Japanese jazz",
+   "notes": "TBM-2, 1970. 180g reissue with obi",
+   "status": "Confirmed",
+   "art": "https://coverartarchive.org/release-group/9399fb76-ccf0-47b9-af7e-6dcc18e03636/front-500",
+   "artSource": "coverartarchive"
+  },
+  {
+   "n": 79,
+   "artist": "Masaru Imada Trio +2",
+   "title": "Green Caterpillar",
+   "category": "Japanese jazz",
+   "notes": "TBM-39. 180g reissue with obi",
+   "status": "Confirmed",
+   "art": "https://coverartarchive.org/release-group/8c6b7c2d-0218-4844-ab6c-7296858d1e70/front-500",
+   "artSource": "coverartarchive"
+  },
+  {
+   "n": 80,
+   "artist": "Miki Matsubara",
+   "title": "Pocket Park",
+   "category": "Japanese pop, city pop & fusion",
+   "notes": "With obi",
+   "status": "Confirmed",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/06/eb/b1/06ebb16a-7e31-5818-4be9-684cb57622dc/PA00204086_0_234544_jacket.jpg/600x600bb.jpg",
+   "artSource": "itunes"
+  },
+  {
+   "n": 81,
+   "artist": "Miles Davis",
+   "title": "Cookin'",
+   "category": "Jazz",
+   "notes": "Original pressing",
+   "status": "Confirmed",
+   "art": "https://coverartarchive.org/release-group/81ba8123-c888-42e4-93b8-5f7dfca63b9c/front-500",
+   "artSource": "coverartarchive"
+  },
+  {
+   "n": 82,
+   "artist": "Miles Davis",
+   "title": "E.S.P.",
+   "category": "Jazz",
+   "notes": "",
+   "status": "Confirmed",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/29/a5/b9/29a5b96c-8d4c-74c5-a886-58623e33de4c/mzi.gemrcyis.jpg/600x600bb.jpg",
+   "artSource": "itunes"
+  },
+  {
+   "n": 83,
+   "artist": "Miles Davis",
+   "title": "Kind of Blue",
+   "category": "Jazz",
+   "notes": "",
+   "status": "Confirmed",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music/7f/9f/d6/mzi.vtnaewef.jpg/600x600bb.jpg",
+   "artSource": "itunes"
+  },
+  {
+   "n": 84,
+   "artist": "Miles Davis",
+   "title": "Miles in Tokyo",
+   "category": "Jazz",
+   "notes": "1964, with Sam Rivers, Herbie Hancock, Ron Carter and Tony Williams",
+   "status": "Confirmed",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music/28/ad/82/mzi.tuknegwi.jpg/600x600bb.jpg",
+   "artSource": "itunes"
+  },
+  {
+   "n": 85,
+   "artist": "Miles Davis",
+   "title": "Sketches of Spain",
+   "category": "Jazz",
+   "notes": "",
+   "status": "Confirmed",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music/v4/cd/86/0c/cd860cb5-675b-2466-158d-487ace32e717/886444505321.jpg/600x600bb.jpg",
+   "artSource": "itunes"
+  },
+  {
+   "n": 86,
+   "artist": "Miles Davis",
+   "title": "The Prestige Recordings",
+   "category": "Jazz",
+   "notes": "Box set",
+   "status": "Confirmed",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/95/73/39/9573392b-7539-e7f1-f33a-b374e118bbc5/23CRGIM38769.rgb.jpg/600x600bb.jpg",
+   "artSource": "itunes"
+  },
+  {
+   "n": 87,
+   "artist": "Miles Davis & John Coltrane",
+   "title": "The Final Tour: Copenhagen, March 24, 1960",
+   "category": "Jazz",
+   "notes": "Columbia Legacy, 2018, first vinyl issue",
+   "status": "Confirmed",
+   "art": null,
+   "artSource": null
+  },
+  {
+   "n": 88,
+   "artist": "Norah Jones",
+   "title": "I Dream of Christmas",
+   "category": "Christmas",
+   "notes": "Deluxe",
+   "status": "Confirmed",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/ec/8a/6c/ec8a6cbb-faef-7cbc-0bd3-ecf169f7db21/22UMGIM17730.rgb.jpg/600x600bb.jpg",
+   "artSource": "itunes"
+  },
+  {
+   "n": 89,
+   "artist": "Nujabes",
+   "title": "Modal Soul",
+   "category": "Hip-hop, electronic & other",
+   "notes": "",
+   "status": "Confirmed",
+   "art": "https://coverartarchive.org/release-group/bd62a5df-6643-3aef-b129-9d4e6e296022/front-500",
+   "artSource": "coverartarchive"
+  },
+  {
+   "n": 90,
+   "artist": "Olivia Dean",
+   "title": "Live at Eventim Apollo",
+   "category": "Pop, R&B & indie",
+   "notes": "",
+   "status": "Confirmed",
+   "art": "https://coverartarchive.org/release-group/0aa2390e-1bf5-4295-a127-c9c662748618/front-500",
+   "artSource": "coverartarchive"
+  },
+  {
+   "n": 91,
+   "artist": "Olivia Dean",
+   "title": "The Art of Loving",
+   "category": "Pop, R&B & indie",
+   "notes": "Alternate cover. Which alt edition is not confirmed",
+   "status": "Check",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/08/e2/21/08e22164-7c0b-1522-818f-e0e74f62dc49/25UMGIM69703.rgb.jpg/600x600bb.jpg",
+   "artSource": "itunes"
+  },
+  {
+   "n": 92,
+   "artist": "Paul Simon",
+   "title": "Negotiations and Love Songs 1971–1986",
+   "category": "Pop, R&B & indie",
+   "notes": "Read from the spine, partly hidden",
+   "status": "Check",
+   "art": "https://coverartarchive.org/release-group/3ed2b388-f3b0-3692-944a-f3d792fe5f69/front-500",
+   "artSource": "coverartarchive"
+  },
+  {
+   "n": 93,
+   "artist": "Phoenix",
+   "title": "Alphabetical",
+   "category": "Pop, R&B & indie",
+   "notes": "Silver vinyl, read from the cover sticker",
+   "status": "Check",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/ac/8c/10/ac8c1097-31e0-cd56-708d-8f89a2fbf7cc/0724359863559_1500x1500_300dpi.jpg/600x600bb.jpg",
+   "artSource": "itunes"
+  },
+  {
+   "n": 94,
+   "artist": "Phoenix",
+   "title": "United",
+   "category": "Pop, R&B & indie",
+   "notes": "Crystal clear vinyl, read from the cover sticker",
+   "status": "Check",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/eb/aa/27/ebaa27e4-37e4-f2ba-3364-433fe2d367d1/dj.oauweqoj.jpg/600x600bb.jpg",
+   "artSource": "itunes"
+  },
+  {
+   "n": 95,
+   "artist": "RAYE",
+   "title": "This Music May Contain Hope.",
+   "category": "Pop, R&B & indie",
+   "notes": "2026, 2LP",
+   "status": "Confirmed",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/50/05/10/5005106d-bb8a-32db-1172-f18405cf4a46/820200038890.jpg/600x600bb.jpg",
+   "artSource": "itunes"
+  },
+  {
+   "n": 96,
+   "artist": "Rogê",
+   "title": "Curyman II",
+   "category": "Pop, R&B & indie",
+   "notes": "Diamond West, 2024",
+   "status": "Confirmed",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/57/5b/4c/575b4c0a-623c-8dda-d53d-a3e1a1694855/47643.jpg/600x600bb.jpg",
+   "artSource": "itunes"
+  },
+  {
+   "n": 97,
+   "artist": "Ryo Fukui",
+   "title": "A Letter from Slowboat",
+   "category": "Japanese jazz",
+   "notes": "His final album, recorded 2015",
+   "status": "Confirmed",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/91/69/8d/91698d11-d6c5-a7fb-87b0-4707de5ca42f/4251804108669_3000.jpg/600x600bb.jpg",
+   "artSource": "itunes"
+  },
+  {
+   "n": 98,
+   "artist": "Ryo Fukui",
+   "title": "Mellow Dream",
+   "category": "Japanese jazz",
+   "notes": "",
+   "status": "Confirmed",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/09/46/de/0946de7e-3218-39e3-db75-e2817e1ba8fc/4941135450413.itmsp.jpg/600x600bb.jpg",
+   "artSource": "itunes"
+  },
+  {
+   "n": 99,
+   "artist": "Ryo Fukui",
+   "title": "My Favorite Tune",
+   "category": "Japanese jazz",
+   "notes": "",
+   "status": "Confirmed",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/37/97/35/379735b1-8d2b-b5b9-44b1-266ad4d4157a/4251804118712_3000.jpg/600x600bb.jpg",
+   "artSource": "itunes"
+  },
+  {
+   "n": 100,
+   "artist": "Ryo Fukui",
+   "title": "Ryo Fukui in New York",
+   "category": "Japanese jazz",
+   "notes": "",
+   "status": "Confirmed",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/37/2b/7f/372b7f17-039c-4c2e-9cc2-cc4d32a6b1bc/4251804108676_3000.jpg/600x600bb.jpg",
+   "artSource": "itunes"
+  },
+  {
+   "n": 101,
+   "artist": "Ryo Fukui",
+   "title": "Scenery",
+   "category": "Japanese jazz",
+   "notes": "",
+   "status": "Confirmed",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/13/07/89/1307897d-b463-5a49-0af9-d8d895259c84/D000000002855.jpg/600x600bb.jpg",
+   "artSource": "itunes"
+  },
+  {
+   "n": 102,
+   "artist": "Ryuichi Sakamoto",
+   "title": "Opus",
+   "category": "Hip-hop, electronic & other",
+   "notes": "",
+   "status": "Confirmed",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/b9/7a/02/b97a0206-d37b-43c8-dda3-6f9795f8e00c/196872221275.jpg/600x600bb.jpg",
+   "artSource": "itunes"
+  },
+  {
+   "n": 103,
+   "artist": "Samm Henshaw",
+   "title": "Honestly, It Could Be Worse",
+   "category": "Pop, R&B & indie",
+   "notes": "",
+   "status": "Confirmed",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/04/43/35/04433559-c573-f844-6e7f-968f06567fa3/820233868938.jpg/600x600bb.jpg",
+   "artSource": "itunes"
+  },
+  {
+   "n": 104,
+   "artist": "She & Him",
+   "title": "A Very She & Him Christmas",
+   "category": "Christmas",
+   "notes": "",
+   "status": "Confirmed",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/f4/ea/af/f4eaafe7-e71b-f955-732f-fdf0659a80aa/64977.jpg/600x600bb.jpg",
+   "artSource": "itunes"
+  },
+  {
+   "n": 105,
+   "artist": "She & Him",
+   "title": "Volume One",
+   "category": "Pop, R&B & indie",
+   "notes": "",
+   "status": "Confirmed",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/64/9c/75/649c75a3-0a3b-3c21-53ea-096036de40a0/56995.jpg/600x600bb.jpg",
+   "artSource": "itunes"
+  },
+  {
+   "n": 106,
+   "artist": "Stan Getz & Charlie Byrd",
+   "title": "Jazz Samba",
+   "category": "Jazz",
+   "notes": "",
+   "status": "Confirmed",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/9c/32/22/9c32222d-0faa-90ce-f761-146be72a7bc9/14UMGIM17170.rgb.jpg/600x600bb.jpg",
+   "artSource": "itunes"
+  },
+  {
+   "n": 107,
+   "artist": "Stan Getz & João Gilberto",
+   "title": "Getz/Gilberto",
+   "category": "Jazz",
+   "notes": "",
+   "status": "Confirmed",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/54/04/b8/5404b8fd-3dbf-9fe1-0513-4611c4dec84e/06UMGIM14182.rgb.jpg/600x600bb.jpg",
+   "artSource": "itunes"
+  },
+  {
+   "n": 108,
+   "artist": "Taylor Swift",
+   "title": "Midnights",
+   "category": "Pop, R&B & indie",
+   "notes": "",
+   "status": "Confirmed",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/fb/b7/5d/fbb75d98-3b52-2fa5-ca82-658194f3c498/23UMGIM58157.rgb.jpg/600x600bb.jpg",
+   "artSource": "itunes"
+  },
+  {
+   "n": 109,
+   "artist": "Taylor Swift",
+   "title": "The Life of a Showgirl",
+   "category": "Pop, R&B & indie",
+   "notes": "",
+   "status": "Confirmed",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/30/0c/5a/300c5a57-d3be-a170-f880-f63380ca6312/25UM1IM19577.rgb.jpg/600x600bb.jpg",
+   "artSource": "itunes"
+  },
+  {
+   "n": 110,
+   "artist": "Taylor Swift",
+   "title": "The Tortured Poets Department",
+   "category": "Pop, R&B & indie",
+   "notes": "",
+   "status": "Confirmed",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/a3/8a/8d/a38a8de5-ae11-154c-dca5-221e6549caee/24UMGIM44778.rgb.jpg/600x600bb.jpg",
+   "artSource": "itunes"
+  },
+  {
+   "n": 111,
+   "artist": "Thee Sacred Souls",
+   "title": "Got a Story to Tell",
+   "category": "Pop, R&B & indie",
+   "notes": "",
+   "status": "Confirmed",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/98/33/c0/9833c0fe-87e6-f084-b0bb-170a6a6bd0b2/107898.jpg/600x600bb.jpg",
+   "artSource": "itunes"
+  },
+  {
+   "n": 112,
+   "artist": "Thee Sacred Souls",
+   "title": "Thee Sacred Souls",
+   "category": "Pop, R&B & indie",
+   "notes": "Daptone, 2022",
+   "status": "Confirmed",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/68/7c/50/687c502f-8b64-4ddb-3cd1-8ba478d5ad7a/dj.zlkowpir.png/600x600bb.jpg",
+   "artSource": "itunes"
+  },
+  {
+   "n": 113,
+   "artist": "Thelonious Monk",
+   "title": "Monk's Dream",
+   "category": "Jazz",
+   "notes": "",
+   "status": "Confirmed",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/14/23/94/14239463-9e84-c9fd-2b3b-7c0feb5c930c/074646353622.jpg/600x600bb.jpg",
+   "artSource": "itunes"
+  },
+  {
+   "n": 114,
+   "artist": "Tsuyoshi Yamamoto Trio",
+   "title": "A Shade of Blue",
+   "category": "Japanese jazz",
+   "notes": "",
+   "status": "Confirmed",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/24/e4/c1/24e4c1ef-f093-bf73-a803-8c1028ef75d8/10.jpg/600x600bb.jpg",
+   "artSource": "itunes"
+  },
+  {
+   "n": 115,
+   "artist": "Tsuyoshi Yamamoto Trio",
+   "title": "Misty",
+   "category": "Japanese jazz",
+   "notes": "TBM, 1974",
+   "status": "Confirmed",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/7d/af/af/7dafafae-fb08-d73b-c0fb-3f3f6b5757ea/4538182962145.png/600x600bb.jpg",
+   "artSource": "itunes"
+  },
+  {
+   "n": 116,
+   "artist": "Vince Guaraldi",
+   "title": "You're a Good Sport, Charlie Brown",
+   "category": "Jazz",
+   "notes": "Original soundtrack, 50th Anniversary Edition",
+   "status": "Confirmed",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/0a/11/d6/0a11d61a-3b27-3f7a-b26f-929f5e632be8/760137183617.png/600x600bb.jpg",
+   "artSource": "itunes"
+  },
+  {
+   "n": 117,
+   "artist": "Vince Guaraldi Trio",
+   "title": "A Charlie Brown Christmas",
+   "category": "Christmas",
+   "notes": "",
+   "status": "Confirmed",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/69/09/b6/6909b604-c967-e6cf-6b9b-dba54e42a2f2/22CRGIM33543.rgb.jpg/600x600bb.jpg",
+   "artSource": "itunes"
+  },
+  {
+   "n": 118,
+   "artist": "Vince Guaraldi Trio",
+   "title": "In Color",
+   "category": "Jazz",
+   "notes": "",
+   "status": "Confirmed",
+   "art": null,
+   "artSource": null
+  },
+  {
+   "n": 119,
+   "artist": "Vince Guaraldi Trio",
+   "title": "Jazz Impressions of A Boy Named Charlie Brown",
+   "category": "Jazz",
+   "notes": "",
+   "status": "Confirmed",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/1c/0c/33/1c0c3344-3f0a-558d-4639-7be54e9d674c/24CRGIM46451.rgb.jpg/600x600bb.jpg",
+   "artSource": "itunes"
+  },
+  {
+   "n": 120,
+   "artist": "wave to earth",
+   "title": "play with earth! 0.03",
+   "category": "Pop, R&B & indie",
+   "notes": "2024 EP, blue vinyl",
+   "status": "Confirmed",
+   "art": "https://coverartarchive.org/release-group/bbebfc62-f199-4355-9669-143de039065d/front-500",
+   "artSource": "coverartarchive"
+  },
+  {
+   "n": 121,
+   "artist": "Yurie Kokubu",
+   "title": "Relief ~72 Hours",
+   "category": "Japanese pop, city pop & fusion",
+   "notes": "Great Tracks reissue, clear neon pink, with obi",
+   "status": "Confirmed",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/29/07/b2/2907b2c6-7736-403e-a7db-7392a7f793aa/jacket_MHCL30150B00Z_550.jpg/600x600bb.jpg",
+   "artSource": "itunes"
+  },
+  {
+   "n": 122,
+   "artist": "The Yussef Dayes Experience",
+   "title": "Live From Mt. Fuji",
+   "category": "Jazz",
+   "notes": "Brownswood, 2026",
+   "status": "Confirmed",
+   "art": null,
+   "artSource": null
+  }
+ ]
+}
